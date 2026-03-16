@@ -1,0 +1,33 @@
+{
+  "ko": {
+    "title": "블루 아카이브 센세능력평가시험",
+    "info0":
+        [
+          "본 시험은 2026년 3월 12일 글로벌 서버를 기준으로 출제됐습니다.",
+          "최대한 시간이 지나도 문제에 영향이 가지 않게 노력했지만, 패치나",
+          "업데이트에 따라 언제든지 정답이 바뀔 수 있는 점 양해 부탁 드립니다."
+        ],
+    "info1_0": "별도로 명시되지 않은 한, 모든 학생의 육성상태는",
+    "info1_1": "전용무기 2성",
+    "info1_2": "EX 스킬 레벨 5",
+    "info1_3": "기본, 서브, 강화 스킬 레벨 10/10/10",
+    "info1_4": "애용품 <strong>없음</strong>",
+    "info1_5": "인 것으로 가정하고 풀어주시기 바랍니다."
+  },
+
+  "en": {
+    "title": "Blue Archive Sensei Aptitude Test",
+    "info0":
+        [
+          "This test is based on the Global Server at 2026/03/12.",
+          "Although I tried my best to design the problems such that the answers would not change over time,",
+          "please understand that any updates may change the correct answers in the future."
+        ],
+    "info1_0": "Please assume that all students have",
+    "info1_1": "Unique Equipment level 50",
+    "info1_2": "EX Skill level 5",
+    "info1_3": "Basic, Enhanced, Sub Skill levels 10/10/10",
+    "info1_4": "<strong>NO</strong> Unique Items",
+    "info1_5": "unless explicitly stated otherwise."
+  }
+}

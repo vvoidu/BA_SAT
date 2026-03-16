@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>센세능력평가시험</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Klee+One&family=Noto+Serif+KR:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="test_wrapper">
+      <div class="test">
+        <h1 id="title" loc_key="title">블루 아카이브 센세능력평가시험</h1>
+        <div class="border_box" id="info">
+          <ul>
+            <li>
+              <span loc_key="info0"></span>
+            </li>
+            <li>
+              <span loc_key="info1_0"></span>
+              <ul>
+                <li><span loc_key="info1_1"></span></li>
+                <li><span loc_key="info1_2"></span></li>
+                <li><span loc_key="info1_3"></span></li>
+                <li><span loc_key="info1_4"></span></li>
+              </ul>
+              <span loc_key="info1_5"></span>
+            </li>
+          </ul>
+        </div>
+
+        <div id="problem_list"></div>
+      </div>
+    </div>
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <div style="display: flex; gap: 2em;">
+          <button class="lang-selector" lang="ko">한국어</button>
+          <button class="lang-selector" lang="en">English</button>
+        </div>
+      </div>
+      <div class="sidebar-list" id="sidebar-list"></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
+

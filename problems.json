@@ -1,0 +1,97 @@
+[
+  {
+    "ko": {
+      "problem":
+          "다음 이벤트 중 카드 뽑기가 없었던 이벤트는?",
+      "choices": [
+        "선상의 바니 체이서",
+        "불인의 마음",
+        "학원 동인 이야기 ~두 명이 도달한 최종회~",
+        "덜렁대는 수녀님과 고서관의 마술사",
+        "용무동주 ~마음에 그리는 것은, 하나의 미래~"
+      ]
+    },
+    "en": {
+      "problem": "Which event did not feature a card draw mechanic?",
+      "choices": [
+        "Bunny Chasers on Board",
+        "An Unconcealed Heart",
+        "Academy Club Story - A Pair's Final Adventure",
+        "The Clumsy Sister and the Magician of the Old Library",
+        "Dragon & Tortoise ~Working Together for a Better Future~"
+      ]
+    },
+    "answer": 4
+  },
+  {
+    "ko": {
+      "problem":
+          "다음 중 이동 속도 감소 능력을 보유한 학생은?",
+      "choices": [
+        "아이리",
+        "노도카",
+        "사오리 (수영복)",
+        "우미카",
+        "스미레 (아르바이트)"
+      ]
+    },
+    "en": {
+      "problem": "Which of the following students has a Movement Speed Down debuff?",
+      "choices": [
+        "Airi",
+        "Nodoka",
+        "Saori (Swimsuit)",
+        "Umika",
+        "Sumire (Part-Timer)"
+      ]
+    },
+    "answer": 1
+  },
+  {
+    "ko": {
+      "problem": [
+        "다음은 선생의 어떤 학생과의 대화다.\n",
+        "<div class='border_box'>\n",
+        "E: 뉴후후, 마스터의 미래의 상대를 점 쳐드릴게요! 마스터의 운명의 상대는 백발이래요!<br>",
+        "S: 주변에 백발인 학생이 너무 많아서 잘 모르겠는걸.<br>",
+        "E: 모자! 모자를 자주 쓰는 학생이에요!<br>",
+        "S: 음... #1#?<br>",
+        "E: 저격총!!! 저격총을 사용해요!!!!!<br>",
+        "S: 흐음, 잘 모르겠는데?\n",
+        "</div>\n",
+        "다음 중 #1#에 들어가기 가장 적절한 인물은?"
+      ],
+      "choices": [
+        "사쿠라이 미요",
+        "히무로 세나",
+        "쿠로다테 하루나",
+        "하누마 마코토",
+        "고료 나구사"
+      ]
+    },
+    "en": {
+      "problem": [
+        "The following is a conversation between Sensei and a student.",
+        "<div class='border_box'>\n",
+        "E: Nyfufu, allow me to read your fortune, Master! I foresee that your fated partner has white hair!<br>",
+        "S: Wonder who that'd be. I have too many white haired students around me to tell.<br>",
+        "E: A hat! She often wears a hat!<br>",
+        "S: Umm... #1#?<br>",
+        "E: A sniper rifle!! She carries a sniper rifle!!!!<br>",
+        "S: Hmm, I wonder who this could be?",
+        "</div>\n",
+        "Who would be most appropriate in #1#?"
+      ],
+      "choices": [
+        "Sakurai Miyo",
+        "Himuro Sena",
+        "Kurodate Haruna",
+        "Hanuma Makoto",
+        "Goryou Nagusa"
+      ]
+    },
+    "answer": 1
+  },
+
+  "fuck json's lack of trailing commas"
+]
